@@ -183,8 +183,8 @@ WP-CLI.
 - **[docs/redirect-health.md](docs/redirect-health.md)** — how redirects are checked, and where to see problems
 - **[docs/abilities.md](docs/abilities.md)** — abilities and MCP clients
 - **[UPGRADING.md](UPGRADING.md)** — upgrading from 1.x to 2.0
-- **[CHANGELOG.md](CHANGELOG.md)** — what changed, and when
-- **[CONTRIBUTING.md](CONTRIBUTING.md)** — development setup and standards
+- **[CHANGELOG.md](https://github.com/Automattic/legacy-redirector/blob/develop/CHANGELOG.md)** — what changed, and when
+- **[CONTRIBUTING.md](https://github.com/Automattic/legacy-redirector/blob/develop/CONTRIBUTING.md)** — development setup and standards
 
 ## Support
 
@@ -195,11 +195,11 @@ Please use GitHub Issues only for bug reports and feature requests, not general 
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
+We welcome contributions! See [CONTRIBUTING.md](https://github.com/Automattic/legacy-redirector/blob/develop/CONTRIBUTING.md) for guidelines.
 
 ## Changelog
 
-See [CHANGELOG.md](./CHANGELOG.md) for the full list of changes.
+See [CHANGELOG.md](https://github.com/Automattic/legacy-redirector/blob/develop/CHANGELOG.md) for the full list of changes.
 
 ## License
 
