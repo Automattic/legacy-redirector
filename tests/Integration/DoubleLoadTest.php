@@ -46,6 +46,7 @@ final class DoubleLoadTest extends TestCase {
 		}
 
 		$this->assertSame( realpath( $plugin_file ), realpath( PLUGIN_FILE ) );
+		$this->assertTrue( VIP_LEGACY_REDIRECTOR_LOADED );
 		$this->assertSame( PLUGIN_FILE, WPCOM_LEGACY_REDIRECTOR_FILE );
 		$this->assertSame( VERSION, WPCOM_LEGACY_REDIRECTOR_VERSION );
 		$this->assertSame( Container::instance(), container() );
