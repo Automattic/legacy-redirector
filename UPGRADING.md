@@ -97,6 +97,12 @@ On a network, run it per site:
 wp site list --field=url | xargs -I % wp --url=% legacy-redirector migrate
 ```
 
+### If version 1.x is still installed somewhere else
+
+Version 2.0 does nothing on a site where 1.x has already loaded from another folder: 1.x keeps serving your redirects, no data is migrated, and the 2.0 admin screens and commands don't appear. To move to 2.0, remove the 1.x copy. It may be loaded from code, such as a `wpcom_vip_load_plugin()` call, rather than activated on the Plugins screen.
+
+Make sure that 1.x doesn't load after 2.0, for example from a theme's `functions.php`. Version 2.0 can't detect that, so both would run.
+
 ### What the migration will not touch
 
 Under 2.0, a `draft` redirect means "deliberately disabled". The migration therefore only publishes drafts that already existed when it began: a redirect created after that is beyond its reach, and one edited after that is skipped, as below. Anything you disable after upgrading is left alone. A site that has no redirects when 2.0 first loads is recorded as already migrated, so the redirects it goes on to create, disabled or not, are never mistaken for 1.x data.

@@ -36,6 +36,18 @@ if ( \defined( __NAMESPACE__ . '\\PLUGIN_FILE' ) ) {
 	return;
 }
 
+// Version 1.x, already loaded from another folder, keeps handling redirects:
+// running beside it would migrate redirects it is still reading and writing.
+// Check for its request handler, not its class, as sites may define a class of
+// that name themselves to keep old calls working.
+if ( false !== \has_filter( 'template_redirect', array( 'WPCOM_Legacy_Redirector', 'maybe_do_redirect' ) ) ) {
+	return;
+}
+
+// The VIP platform looks for this constant, named after the integration's slug,
+// and leaves its own copy of the plugin unloaded when a site already has one.
+\define( 'VIP_LEGACY_REDIRECTOR_LOADED', true );
+
 // Namespaced constants.
 const PLUGIN_FILE = __FILE__;
 const VERSION     = '2.0.0-alpha';
